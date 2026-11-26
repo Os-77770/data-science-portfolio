@@ -1,0 +1,128 @@
+// ============================================================================
+// DAX measures — Harbor & Pine Retail Sales & Commissions dashboard
+// Paste each block as a new measure (Modeling > New Measure) in Power BI
+// Desktop. All measures run against the star schema in star_schema.md.
+// Verified logic: the Python reconciliation script (src/checks.py)
+// proves the underlying numbers tie to the source files, so these
+// measures aggregate values that are already proven correct.
+// ============================================================================
+
+// --- SALES ------------------------------------------------------------------
+
+// Total sales across whatever is in filter context (store, month,
+// salesperson, product). The base of nearly every visual.
+Total Sales =
+SUM ( fact_sales[sales_amount] )
+
+// Total cost of goods sold, for margin analysis.
+Total Cost =
+SUM ( fact_sales[cost_amount] )
+
+// Gross profit and margin. Gross profit is also a column on
+// fact_sales (Power Query), but the measure is what the visuals use
+// so it stays correct under any filter.
+Gross Profit =
+[Total Sales] - [Total Cost]
+
+Gross Margin % =
+DIVIDE ( [Gross Profit], [Total Sales] )
+
+// --- COMMISSION -------------------------------------------------------------
+
+// Total commission payable. commission_amount is stored per sale line
+// (sales x the salesperson's tier rate), so this is a plain sum —
+// no rate logic in the measure, which keeps it auditable.
+Total Commission =
+SUM ( fact_sales[commission_amount] )
+
+// Blended commission rate actually paid: total commission divided by
+// total sales. 4.30% for the full year (the mix of Lead 7% / Senior
+// 5% / Associate 3% tiers). DIVIDE returns blank instead of an error
+// when there are no sales in context.
+Commission Rate =
+DIVIDE ( [Total Commission], [Total Sales] )
+
+// Commission for the salesperson(s) in the current filter context.
+// Use in a table or matrix with dim_salesperson[full_name] on rows:
+// each row then shows that person's commission. The companion rank
+// measure below orders them.
+Commission by Salesperson =
+SUM ( fact_sales[commission_amount] )
+
+// Rank of the current salesperson by commission, densest first.
+// ALL removes the salesperson filter so the rank is computed against
+// the whole company (or the whole store/district still in context,
+// because ALL only clears the salesperson column).
+Commission Rank =
+RANKX (
+    ALL ( dim_salesperson[full_name] ),
+    [Total Commission],
+    ,
+    DESC,
+    Dense
+)
+
+// Share of the commission pool in context (store, district, or
+// company). ALL on the dimension clears the salesperson filter only,
+// so the denominator respects the store/district the user is looking
+// at while the numerator is the current salesperson.
+Commission Share % =
+DIVIDE (
+    [Total Commission],
+    CALCULATE ( [Total Commission], ALL ( dim_salesperson ) )
+)
+
+// --- TIME INTELLIGENCE ------------------------------------------------------
+
+// Year-to-date sales. Requires dim_date marked as the date table
+// (see power_query/README.md) and the active relationship
+// dim_date[date_key] -> fact_sales[date_key].
+YTD Sales =
+TOTALYTD ( [Total Sales], dim_date[date] )
+
+// Prior-year sales is not defined here on purpose: the dataset is a
+// single year (2025), so SAMEPERIODLASTYEAR would always be blank.
+// A same-period comparison needs a second year of source data.
+
+// --- TARGETS ----------------------------------------------------------------
+
+// Total target. fact_target sits at store-month grain and joins the
+// conformed dim_month, so this respects month and store filters.
+// It does NOT respond to a dim_date (day-level) slicer — see
+// star_schema.md for why the report filters on dim_month.
+Total Target =
+SUM ( fact_target[target_amount] )
+
+// Sales as a share of target. 97.0% for the full year; by store it
+// runs 90.3% (Petoskey) to 105.0% (Troy).
+Sales vs Target =
+DIVIDE ( [Total Sales], [Total Target] )
+
+// Dollar variance to target — the number a district manager acts on.
+Sales vs Target Variance =
+[Total Sales] - [Total Target]
+
+// --- TICKET -----------------------------------------------------------------
+
+// Average ticket: total sales divided by distinct transactions.
+// DISTINCTCOUNT on transaction_id is correct because one transaction
+// is 1-3 sale lines in the same store, on the same date, by the same
+// salesperson (checks.py proves that). $150.05 for the full year.
+Average Ticket =
+DIVIDE ( [Total Sales], DISTINCTCOUNT ( fact_sales[transaction_id] ) )
+
+// Average commission earned per transaction — the per-ticket view of
+// the commission question, useful on the salesperson detail page.
+Commission per Transaction =
+DIVIDE ( [Total Commission], DISTINCTCOUNT ( fact_sales[transaction_id] ) )
+
+// --- COUNTS (used as card visuals and in tooltips) --------------------------
+
+Transaction Count =
+DISTINCTCOUNT ( fact_sales[transaction_id] )
+
+Sale Line Count =
+COUNTROWS ( fact_sales )
+
+Store Count =
+DISTINCTCOUNT ( dim_store[store_id] )

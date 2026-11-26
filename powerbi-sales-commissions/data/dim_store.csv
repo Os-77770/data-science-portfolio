@@ -1,0 +1,13 @@
+store_id,store_name,city,district_id,open_date,size_sqft
+S01,Harbor & Pine - Traverse City,Traverse City,D01,2019-03-15,8200
+S02,Harbor & Pine - Petoskey,Petoskey,D01,2019-03-15,6400
+S03,Harbor & Pine - Marquette,Marquette,D01,2019-03-15,7100
+S04,Harbor & Pine - Sault Ste. Marie,Sault Ste. Marie,D01,2019-03-15,5900
+S05,Harbor & Pine - Grand Rapids,Grand Rapids,D02,2019-03-15,12400
+S06,Harbor & Pine - Lansing,Lansing,D02,2019-03-15,9800
+S07,Harbor & Pine - Ann Arbor,Ann Arbor,D02,2021-06-01,11300
+S08,Harbor & Pine - Flint,Flint,D02,2021-06-01,7600
+S09,Harbor & Pine - Detroit,Detroit,D03,2021-06-01,14200
+S10,Harbor & Pine - Dearborn,Dearborn,D03,2021-06-01,10900
+S11,Harbor & Pine - Troy,Troy,D03,2021-06-01,9600
+S12,Harbor & Pine - Kalamazoo,Kalamazoo,D03,2021-06-01,8800

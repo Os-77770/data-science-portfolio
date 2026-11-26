@@ -1,0 +1,45 @@
+[PASS] row count fact_sales >= 20,000: rows=35,157
+[PASS] row count dim_date = 365: rows=365
+[PASS] row count dim_district = 3: rows=3
+[PASS] row count dim_store = 12: rows=12
+[PASS] row count dim_product = 24: rows=24
+[PASS] row count dim_salesperson = 24: rows=24
+[PASS] row count fact_target = 144: rows=144
+[PASS] row count dim_month = 12: rows=12
+[PASS] dim_month year_month values match fact_target months: months=12
+[PASS] total sales ties to quantity x unit_price: stored=$3,506,472.07 recomputed=$3,506,472.07
+[PASS] total cost ties to quantity x unit_cost: stored=$1,928,372.05 recomputed=$1,928,372.05
+[PASS] dim_salesperson rate matches tier: mismatched rows=0
+[PASS] commission_amount = sales_amount x tier rate on every row: mismatched rows=0
+[PASS] fact commission_rate matches dim_salesperson rate: mismatched rows=0
+[PASS] total commission ties to recomputed commission: stored=$150,607.74 recomputed=$150,607.74
+[PASS] referential integrity: 0 orphaned foreign keys: fact store_id=0, fact product_id=0, fact salesperson_id=0, fact date_key=0, salesperson store_id=0, store district_id=0, target store_id=0
+[PASS] dim_date covers every day of 2025, no gaps or duplicates: first=20250101 last=20251231
+[PASS] fact_sales covers all 12 months of 2025: months=12
+[PASS] every fact date exists in dim_date: fact distinct dates=365
+[PASS] fact_target has one row per store x month, no duplicates: rows=144 unique=144
+[PASS] all fact_target amounts are positive: 
+[PASS] overall sales vs target is in a sane band (80-120%): attainment=97.0% sales=$3,506,472.07 target=$3,614,600.00
+[PASS] all quantities > 0: 
+[PASS] all unit prices and sales amounts > 0: 
+[PASS] all commission amounts >= 0: 
+[PASS] sale_id values are unique: 
+[PASS] one transaction = one store, one date, one salesperson: transactions=23,369 inconsistent=0
+[PASS] rls_permissions: 12 store managers + 3 district managers + 1 corporate: rows=16
+[PASS] rls_permissions rows point at real stores/districts: bad rows=0
+
+fact_sales rows: 35,157
+transactions: 23,369
+total sales: $3,506,472.07
+total cost: $1,928,372.05
+gross margin: 45.0%
+total commission: $150,607.74
+overall commission rate: 4.30%
+average ticket: $150.05
+total target: $3,614,600.00
+overall sales vs target: 97.0%
+top store: Harbor & Pine - Detroit ($444,525.27)
+top salesperson: Henry Grant (sales $224,357.11, commission $6,731.06)
+best month: December 2025 ($377,863.19)
+
+29/29 checks passed

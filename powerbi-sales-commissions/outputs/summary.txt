@@ -1,0 +1,13 @@
+fact_sales rows: 35,157
+transactions: 23,369
+total sales: $3,506,472.07
+total cost: $1,928,372.05
+gross margin: 45.0%
+total commission: $150,607.74
+overall commission rate: 4.30%
+average ticket: $150.05
+total target: $3,614,600.00
+overall sales vs target: 97.0%
+top store: Harbor & Pine - Detroit ($444,525.27)
+top salesperson: Henry Grant (sales $224,357.11, commission $6,731.06)
+best month: December 2025 ($377,863.19)

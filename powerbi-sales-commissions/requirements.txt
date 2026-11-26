@@ -1,0 +1,5 @@
+# The generator (src/generate_data.py) and the reconciliation script
+# (src/checks.py) run on the Python standard library alone.
+# pandas / numpy are listed for ad-hoc exploration of the CSVs.
+pandas>=2.0
+numpy>=1.24

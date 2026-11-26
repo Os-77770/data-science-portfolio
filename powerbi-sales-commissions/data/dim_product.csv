@@ -1,0 +1,25 @@
+product_id,product_name,category,subcategory,unit_price,unit_cost
+PR01,Men's Cotton Crew Tee,Apparel,Tops,24.00,13.20
+PR02,Women's Denim Jacket,Apparel,Outerwear,89.00,48.95
+PR03,Kids' Graphic Hoodie,Apparel,Tops,38.00,20.90
+PR04,Wool Blend Scarf,Apparel,Accessories,32.00,17.60
+PR05,Running Shoes,Apparel,Footwear,119.00,65.45
+PR06,Linen Button-Down Shirt,Apparel,Tops,54.00,29.70
+PR07,Ceramic Dinner Set (16 pc),Home Goods,Kitchen,129.00,70.95
+PR08,Cotton Throw Blanket,Home Goods,Bedding,49.00,26.95
+PR09,LED Table Lamp,Home Goods,Lighting,69.00,37.95
+PR10,Stainless Cookware Set,Home Goods,Kitchen,199.00,109.45
+PR11,Wall Mirror 24in,Home Goods,Decor,79.00,43.45
+PR12,Bath Towel Set (4 pc),Home Goods,Bath,44.00,24.20
+PR13,Wireless Noise-Cancel Headphones,Electronics,Audio,149.00,81.95
+PR14,Smart Speaker,Electronics,Smart Home,99.00,54.45
+PR15,Portable Charger 20k mAh,Electronics,Accessories,39.00,21.45
+PR16,Bluetooth Speaker,Electronics,Audio,59.00,32.45
+PR17,Fitness Tracker,Electronics,Wearables,89.00,48.95
+PR18,Streaming Stick 4K,Electronics,Video,49.00,26.95
+PR19,Yoga Mat Pro,Sporting Goods,Fitness,59.00,32.45
+PR20,Insulated Water Bottle 32oz,Sporting Goods,Outdoor,29.00,15.95
+PR21,Dumbbell Set 20lb,Sporting Goods,Fitness,79.00,43.45
+PR22,Camping Lantern,Sporting Goods,Outdoor,34.00,18.70
+PR23,Tennis Racket,Sporting Goods,Racquet Sports,99.00,54.45
+PR24,Gym Duffel Bag,Sporting Goods,Bags,64.00,35.20

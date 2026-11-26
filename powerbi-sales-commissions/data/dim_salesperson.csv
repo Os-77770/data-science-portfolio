@@ -1,0 +1,25 @@
+salesperson_id,first_name,last_name,full_name,store_id,hire_date,commission_tier,commission_rate
+P01,Ava,Garcia,Ava Garcia,S01,2021-12-22,Associate,0.03
+P02,Lily,Taylor,Lily Taylor,S01,2019-10-21,Senior,0.05
+P03,Aisha,Patel,Aisha Patel,S02,2020-09-24,Associate,0.03
+P04,Noah,Fisher,Noah Fisher,S02,2020-03-15,Associate,0.03
+P05,Jordan,Diaz,Jordan Diaz,S03,2022-05-21,Associate,0.03
+P06,Zara,Nguyen,Zara Nguyen,S03,2023-04-22,Senior,0.05
+P07,Ivy,Chen,Ivy Chen,S04,2021-01-08,Associate,0.03
+P08,Fatima,Cole,Fatima Cole,S04,2019-06-13,Senior,0.05
+P09,Grace,Johnson,Grace Johnson,S05,2021-02-07,Associate,0.03
+P10,Mia,Rossi,Mia Rossi,S05,2023-12-11,Associate,0.03
+P11,Ruby,Smith,Ruby Smith,S06,2020-11-16,Lead,0.07
+P12,Marcus,Kim,Marcus Kim,S06,2022-11-15,Associate,0.03
+P13,Sofia,Ali,Sofia Ali,S07,2020-05-05,Associate,0.03
+P14,Liam,Murphy,Liam Murphy,S07,2020-12-18,Senior,0.05
+P15,Ethan,Lopez,Ethan Lopez,S08,2023-05-24,Senior,0.05
+P16,Lucas,Singh,Lucas Singh,S08,2023-07-19,Lead,0.07
+P17,Henry,Grant,Henry Grant,S09,2022-06-08,Associate,0.03
+P18,Nadia,Ahmed,Nadia Ahmed,S09,2020-09-16,Senior,0.05
+P19,Elena,Wells,Elena Wells,S10,2019-01-28,Associate,0.03
+P20,Adam,Hassan,Adam Hassan,S10,2019-03-21,Senior,0.05
+P21,David,Lee,David Lee,S11,2020-11-14,Senior,0.05
+P22,Omar,Brown,Omar Brown,S11,2023-02-13,Lead,0.07
+P23,Sam,Brooks,Sam Brooks,S12,2022-10-15,Lead,0.07
+P24,Caleb,Khan,Caleb Khan,S12,2023-05-18,Associate,0.03

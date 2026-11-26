@@ -1,0 +1,17 @@
+email,role,district_id,store_id
+lily.taylor@harborpine.example,Store Manager,D01,S01
+aisha.patel@harborpine.example,Store Manager,D01,S02
+zara.nguyen@harborpine.example,Store Manager,D01,S03
+fatima.cole@harborpine.example,Store Manager,D01,S04
+grace.johnson@harborpine.example,Store Manager,D02,S05
+ruby.smith@harborpine.example,Store Manager,D02,S06
+liam.murphy@harborpine.example,Store Manager,D02,S07
+lucas.singh@harborpine.example,Store Manager,D02,S08
+nadia.ahmed@harborpine.example,Store Manager,D03,S09
+adam.hassan@harborpine.example,Store Manager,D03,S10
+omar.brown@harborpine.example,Store Manager,D03,S11
+sam.brooks@harborpine.example,Store Manager,D03,S12
+maya.thompson@harborpine.example,District Manager,D01,
+james.okafor@harborpine.example,District Manager,D02,
+priya.nair@harborpine.example,District Manager,D03,
+dana.lee@harborpine.example,Corporate,,
