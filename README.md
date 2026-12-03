@@ -23,6 +23,27 @@ Star-schema sales and commissions model in Power BI: DAX measures, Power Query, 
 → [Power BI project](powerbi-sales-commissions)
 
 
+### 🧪 A/B Test Analysis
+
+Designed and analyzed an A/B test on 40,000 visitors: power analysis (6,693 per group), sample ratio mismatch and balance checks, two-proportion z-test and Welch's t-test. The redesigned page lifted conversion 9.94% to 11.65% (+1.70 pp, 95% CI 1.10–2.31, p < 0.001) and revenue per visitor $6.89 to $8.12.
+
+→ [A/B test project](ab-test-analysis)
+
+
+### 🔮 Time-Series Forecasting
+
+SARIMA forecast on 36 months of monthly sales: stationarity testing (ADF), model selection by AIC (SARIMA(1,1,0)x(0,1,0,12)), and residual checks (Ljung-Box). Holdout MAPE 4.70% vs 12.00% for a seasonal-naive baseline; 2026 H1 forecast $1,109,010 with 95% confidence intervals.
+
+→ [Forecasting project](time-series-forecasting)
+
+
+### 🧠 Product Cost Assistant: RAG + LLM Agent
+
+RAG assistant over 10 supplier contracts (MiniLM embeddings + FAISS retrieval, recall@3 1.000) with a local LLM (Phi-3-mini) generating cited answers (15/15 grounded), plus an LLM tool-calling agent routing between document search and a SQL cost database (12/12 correct) and decomposing cost variances into price, volume, and surcharge effects. Streamlit UI.
+
+→ [GenAI project](genai-product-cost-assistant)
+
+
 ### 📉 Customer Churn Analytics Pipeline
 
 SQLite ETL + segmentation SQL, Python EDA, and a churn classifier comparison (logistic regression vs random forest, 5-fold cross-validation; logistic regression won, ROC-AUC 0.75, catches 72% of churners). Key finding: 47.8% of customers churn in their first year.
@@ -70,7 +91,7 @@ Regression modeling with ridge regularization, cross-validation, and hyperparame
 
 - **Languages:** Python, SQL, R, Java, C++, Excel
 
-- **Data & ML:** pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras, PySpark, Hadoop, ETL pipelines, PostgreSQL, dbt, feature engineering, predictive modeling, hypothesis testing, cross-validation
+- **Data & ML:** pandas, NumPy, SciPy, scikit-learn, TensorFlow/Keras, PySpark, Hadoop, ETL pipelines, PostgreSQL, dbt, feature engineering, predictive modeling, hypothesis testing, cross-validation, A/B testing, experiment design, time-series forecasting (SARIMA), RAG, LLM evaluation, FAISS, statsmodels
 
 - **BI & Visualization:** Power BI (DAX, Power Query, RLS), Tableau, dashboard development, KPI reporting, Matplotlib, Seaborn
 
