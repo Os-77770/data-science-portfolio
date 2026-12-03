@@ -1,7 +1,0 @@
-faiss-cpu
-streamlit
-onnxruntime
-onnxruntime-genai
-tokenizers
-numpy
-huggingface_hub
