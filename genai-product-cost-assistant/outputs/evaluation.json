@@ -1,0 +1,412 @@
+{
+  "retrieval": {
+    "n_questions": 15,
+    "recall_at_1": 0.933,
+    "recall_at_3": 1.0,
+    "mrr": 0.967,
+    "detail": [
+      {
+        "question": "What is the fuel surcharge for Vantage Packaging and when does it start?",
+        "expected_doc": "02_rate_sheet_vantage_packaging.txt",
+        "retrieved_docs": [
+          "09_surcharge_schedule_general.txt",
+          "02_rate_sheet_vantage_packaging.txt",
+          "02_rate_sheet_vantage_packaging.txt"
+        ],
+        "rank": 2
+      },
+      {
+        "question": "What is the steel coil unit price from June 2025?",
+        "expected_doc": "01_master_supply_agreement_copperline.txt",
+        "retrieved_docs": [
+          "01_master_supply_agreement_copperline.txt",
+          "08_cost_memo_q2_2025_review.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Why did NorthPeak Polymers order volume fall in April 2025?",
+        "expected_doc": "03_cost_memo_northpeak_volume.txt",
+        "retrieved_docs": [
+          "03_cost_memo_northpeak_volume.txt",
+          "03_cost_memo_northpeak_volume.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the per-shipment freight rate from March 2025?",
+        "expected_doc": "04_logistics_rate_notice_bluerock.txt",
+        "retrieved_docs": [
+          "04_logistics_rate_notice_bluerock.txt",
+          "04_logistics_rate_notice_bluerock.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Does Summit Chemicals have any price increases in 2025?",
+        "expected_doc": "05_price_list_summit_chemicals.txt",
+        "retrieved_docs": [
+          "05_price_list_summit_chemicals.txt",
+          "03_cost_memo_northpeak_volume.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "When does the Ironwood paper price increase take effect?",
+        "expected_doc": "06_supplier_agreement_ironwood.txt",
+        "retrieved_docs": [
+          "06_supplier_agreement_ironwood.txt",
+          "06_supplier_agreement_ironwood.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the threshold for flagging a cost variance for review?",
+        "expected_doc": "07_procurement_policy_variance_review.txt",
+        "retrieved_docs": [
+          "07_procurement_policy_variance_review.txt",
+          "07_procurement_policy_variance_review.txt",
+          "07_procurement_policy_variance_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What was the largest driver of higher spend in Q2 2025?",
+        "expected_doc": "08_cost_memo_q2_2025_review.txt",
+        "retrieved_docs": [
+          "08_cost_memo_q2_2025_review.txt",
+          "04_logistics_rate_notice_bluerock.txt",
+          "09_surcharge_schedule_general.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Which suppliers currently apply a fuel surcharge?",
+        "expected_doc": "09_surcharge_schedule_general.txt",
+        "retrieved_docs": [
+          "09_surcharge_schedule_general.txt",
+          "09_surcharge_schedule_general.txt",
+          "02_rate_sheet_vantage_packaging.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What are the payment terms in the master supply agreement?",
+        "expected_doc": "10_master_supply_agreement_general_terms.txt",
+        "retrieved_docs": [
+          "10_master_supply_agreement_general_terms.txt",
+          "05_price_list_summit_chemicals.txt",
+          "07_procurement_policy_variance_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the audit right in the Copperline agreement?",
+        "expected_doc": "01_master_supply_agreement_copperline.txt",
+        "retrieved_docs": [
+          "01_master_supply_agreement_copperline.txt",
+          "10_master_supply_agreement_general_terms.txt",
+          "01_master_supply_agreement_copperline.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How much is the handling fee for rush orders?",
+        "expected_doc": "09_surcharge_schedule_general.txt",
+        "retrieved_docs": [
+          "09_surcharge_schedule_general.txt",
+          "02_rate_sheet_vantage_packaging.txt",
+          "05_price_list_summit_chemicals.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the minimum order quantity for Copperline steel?",
+        "expected_doc": "01_master_supply_agreement_copperline.txt",
+        "retrieved_docs": [
+          "01_master_supply_agreement_copperline.txt",
+          "01_master_supply_agreement_copperline.txt",
+          "08_cost_memo_q2_2025_review.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the delivery fee for Vantage orders under $500?",
+        "expected_doc": "02_rate_sheet_vantage_packaging.txt",
+        "retrieved_docs": [
+          "02_rate_sheet_vantage_packaging.txt",
+          "05_price_list_summit_chemicals.txt",
+          "02_rate_sheet_vantage_packaging.txt"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How much notice is required to terminate a master supply agreement for convenience?",
+        "expected_doc": "10_master_supply_agreement_general_terms.txt",
+        "retrieved_docs": [
+          "10_master_supply_agreement_general_terms.txt",
+          "10_master_supply_agreement_general_terms.txt",
+          "05_price_list_summit_chemicals.txt"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "agent": {
+    "n_questions": 4,
+    "passed": 4,
+    "detail": [
+      {
+        "question": "Why did Copperline Metals cost increase in June 2025?",
+        "route": "sql_tool",
+        "months": [
+          "2025-05",
+          "2025-06"
+        ],
+        "change": 288.88,
+        "event_found": true,
+        "passed": true
+      },
+      {
+        "question": "Why did NorthPeak Polymers cost fall in April 2025?",
+        "route": "sql_tool",
+        "months": [
+          "2025-03",
+          "2025-04"
+        ],
+        "change": -899.98,
+        "event_found": true,
+        "passed": true
+      },
+      {
+        "question": "Why did BlueRock Logistics cost rise in March 2025?",
+        "route": "sql_tool",
+        "months": [
+          "2025-02",
+          "2025-03"
+        ],
+        "change": 1491.03,
+        "event_found": true,
+        "passed": true
+      },
+      {
+        "question": "Why did Vantage Packaging cost change in September 2025?",
+        "route": "sql_tool",
+        "months": [
+          "2025-08",
+          "2025-09"
+        ],
+        "change": -23.03,
+        "event_found": true,
+        "passed": true
+      }
+    ]
+  },
+  "generation": {
+    "n_questions": 15,
+    "grounded": 15,
+    "grounded_fraction": 1.0,
+    "detail": [
+      {
+        "question": "What is the fuel surcharge for Vantage Packaging and when does it start?",
+        "generated": "The fuel surcharge for Vantage Packaging is 3 percent, starting from September 1, 2025 [1][2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the steel coil unit price from June 2025?",
+        "generated": "The steel coil unit price from June 2025 is USD 2.59 per kilogram [1][2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "Why did NorthPeak Polymers order volume fall in April 2025?",
+        "generated": "The NorthPeak Polymers order volume fell in April 2025 due to a production schedule change that moved one production line to a two-shift pattern, reducing resin consumption [1][2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the per-shipment freight rate from March 2025?",
+        "generated": "The per-shipment freight rate from March 2025 is USD 455 [1][2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "Does Summit Chemicals have any price increases in 2025?",
+        "generated": "No, Summit Chemicals does not have any price increases in 2025 [1].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "When does the Ironwood paper price increase take effect?",
+        "generated": "The Ironwood paper price increase takes effect from October 1, 2025, as stated in [2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the threshold for flagging a cost variance for review?",
+        "generated": "The threshold for flagging a cost variance for review is when a supplier's total monthly cost moves by more than 5 percent or by more than USD 2,000, whichever is reached first [1][3].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What was the largest driver of higher spend in Q2 2025?",
+        "generated": "The largest driver of higher spend in Q2 2025 was Copperline Metals, as indicated in [1]: \"The largest driver was Copperline Metals.\"",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "Which suppliers currently apply a fuel surcharge?",
+        "generated": "[2] GENERAL SURCHARGE SCHEDULE\nNo other supplier currently applies a fuel surcharge. [2]\n\n[3] VANTAGE PACKAGING CO - RATE SHEET 2025\nNo other supplier currently applies a fuel surcharge. [3]",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What are the payment terms in the master supply agreement?",
+        "generated": "The payment terms in the master supply agreement are Net 30 days from the invoice date for all suppliers under a master supply agreement, as stated in [1].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the audit right in the Copperline agreement?",
+        "generated": "The audit right in the Copperline agreement [2] allows the buyer to audit Copperline Metals' invoices, delivery notes, and price calculations once per calendar year with 30 days written notice. [2]",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "How much is the handling fee for rush orders?",
+        "generated": "The handling fee for rush orders is USD 15 [1].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the minimum order quantity for Copperline steel?",
+        "generated": "The minimum order quantity for Copperline steel is 500 kilograms per shipment [2].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "What is the delivery fee for Vantage orders under $500?",
+        "generated": "The delivery fee for Vantage orders under $500 is USD 25 [3].",
+        "judge": "YES",
+        "grounded": true
+      },
+      {
+        "question": "How much notice is required to terminate a master supply agreement for convenience?",
+        "generated": "To terminate a master supply agreement for convenience, 90 days written notice is required [2].",
+        "judge": "YES",
+        "grounded": true
+      }
+    ]
+  },
+  "routing": {
+    "n_questions": 12,
+    "llm_accuracy": 1.0,
+    "rule_accuracy": 0.917,
+    "llm_correct": 12,
+    "rule_correct": 11,
+    "detail": [
+      {
+        "question": "Why did Copperline Metals cost increase in June 2025?",
+        "expected": "sql_tool",
+        "llm_route": "sql_tool",
+        "rule_route": "sql_tool",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "Why did NorthPeak Polymers cost fall in April 2025?",
+        "expected": "sql_tool",
+        "llm_route": "sql_tool",
+        "rule_route": "sql_tool",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "Why did BlueRock Logistics cost rise in March 2025?",
+        "expected": "sql_tool",
+        "llm_route": "sql_tool",
+        "rule_route": "sql_tool",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "Why did Vantage Packaging cost change in September 2025?",
+        "expected": "sql_tool",
+        "llm_route": "sql_tool",
+        "rule_route": "sql_tool",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "What is the fuel surcharge for Vantage Packaging and when does it start?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "What is the steel coil unit price from June 2025?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "What is the per-shipment freight rate from March 2025?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "Does Summit Chemicals have any price increases in 2025?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "sql_tool",
+        "llm_correct": true,
+        "rule_correct": false
+      },
+      {
+        "question": "What is the threshold for flagging a cost variance for review?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "What are the payment terms in the master supply agreement?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "What is the audit right in the Copperline agreement?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      },
+      {
+        "question": "How much is the handling fee for rush orders?",
+        "expected": "document_retrieval",
+        "llm_route": "document_retrieval",
+        "rule_route": "document_retrieval",
+        "llm_correct": true,
+        "rule_correct": true
+      }
+    ]
+  }
+}
