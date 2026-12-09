@@ -108,6 +108,35 @@ and Phi-3-mini (int4, ~2.7 GB). The project needs no API key. Set
 `LLM_MODEL_DIR` or `EMBEDDING_MODEL_DIR` to point at a local copy
 instead of downloading.
 
+## Docker
+
+I added a Dockerfile so the app runs the same way anywhere:
+
+```bash
+docker build -t product-cost-assistant .
+docker run -p 8501:8501 product-cost-assistant
+# open http://localhost:8501
+```
+
+The models are not baked into the image — they download from Hugging
+Face on first use (about 90 MB for the embedding model and 2.7 GB for
+Phi-3-mini), so the first run needs network access and a few minutes.
+To run the checks inside the container instead of starting the app:
+
+```bash
+docker run --rm product-cost-assistant python3 src/checks.py --skip-llm
+```
+
+## Continuous integration
+
+Every push and pull request runs the check suite on GitHub Actions
+(`.github/workflows/ci.yml`): it installs the dependencies,
+regenerates the synthetic data, and runs `python3 src/checks.py
+--skip-llm`. The `--skip-llm` flag skips the five checks that need
+the language model, so CI only downloads the embedding model and
+finishes in a few minutes; I run the full 24-check suite, including
+the language model, locally before I push.
+
 ## Project layout
 
 ```
