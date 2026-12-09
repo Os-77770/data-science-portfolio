@@ -1,0 +1,28 @@
+name: GenAI Product Cost Assistant CI
+
+on:
+  push:
+    paths:
+      - "genai-product-cost-assistant/**"
+      - ".github/workflows/genai-ci.yml"
+  pull_request:
+    paths:
+      - "genai-product-cost-assistant/**"
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: genai-product-cost-assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Regenerate the synthetic data
+        run: python3 src/generate_data.py
+      - name: Run the checks (fast suite, no LLM download)
+        run: python3 src/checks.py --skip-llm
