@@ -1,0 +1,45 @@
+[PASS] (a) raw CSV has 119,390 rows — 119390 rows
+[PASS] (a) raw CSV has the 32 expected columns — 32 columns
+[PASS] (a) Check-Out + Canceled + No-Show = total bookings — 75166 + 43017 + 1207 = 119390
+[PASS] (a) is_canceled = Canceled + No-Show — is_canceled sum 44224
+[PASS] (a) hotels are City 79,330 and Resort 40,060 — {'City Hotel': 79330, 'Resort Hotel': 40060}
+[PASS] (a) monthly room-nights recompute from the raw CSV — 0 mismatched month-hotel cells
+[PASS] (a) overall monthly room-nights recompute from the raw CSV — 0 mismatched months
+[PASS] (a) elasticity sample drops exactly the ADR<=0 or ADR>500 rows — dropped 1963 rows; panel has 52 rows
+[PASS] (b) Overall: recomputed holdout MAPE matches results.json — recomputed MAPE 15.33% vs recorded 15.33%
+[PASS] (b) Overall: recomputed seasonal-naive MAPE matches — recomputed naive MAPE 4.97% vs recorded 4.97%
+[PASS] (b) City Hotel: recomputed holdout MAPE matches results.json — recomputed MAPE 15.72% vs recorded 15.72%
+[PASS] (b) City Hotel: recomputed seasonal-naive MAPE matches — recomputed naive MAPE 6.38% vs recorded 6.38%
+[PASS] (b) Resort Hotel: recomputed holdout MAPE matches results.json — recomputed MAPE 8.98% vs recorded 8.98%
+[PASS] (b) Resort Hotel: recomputed seasonal-naive MAPE matches — recomputed naive MAPE 4.79% vs recorded 4.79%
+[PASS] (c) Overall: forecast has exactly 6 periods — 6 periods: 2017-09, 2017-10, 2017-11, 2017-12, 2018-01, 2018-02
+[PASS] (c) Overall: trend factor recomputes — recorded 1.0406 vs recomputed 1.0406
+[PASS] (c) Overall: naive raw values repeat the same month last year — raw total 56,014
+[PASS] (c) Overall: forecast values equal raw naive x trend
+[PASS] (c) Overall: 95% intervals equal value +/-1.96 x naive holdout RMSE (669.87)
+[PASS] (c) Overall: forecast total equals the sum of the months — total 58,287 room-nights
+[PASS] (c) City Hotel: forecast has exactly 6 periods — 6 periods: 2017-09, 2017-10, 2017-11, 2017-12, 2018-01, 2018-02
+[PASS] (c) City Hotel: trend factor recomputes — recorded 1.0531 vs recomputed 1.0531
+[PASS] (c) City Hotel: naive raw values repeat the same month last year — raw total 31,330
+[PASS] (c) City Hotel: forecast values equal raw naive x trend
+[PASS] (c) City Hotel: 95% intervals equal value +/-1.96 x naive holdout RMSE (435.87)
+[PASS] (c) City Hotel: forecast total equals the sum of the months — total 32,994 room-nights
+[PASS] (c) Resort Hotel: forecast has exactly 6 periods — 6 periods: 2017-09, 2017-10, 2017-11, 2017-12, 2018-01, 2018-02
+[PASS] (c) Resort Hotel: trend factor recomputes — recorded 1.0256 vs recomputed 1.0256
+[PASS] (c) Resort Hotel: naive raw values repeat the same month last year — raw total 24,684
+[PASS] (c) Resort Hotel: forecast values equal raw naive x trend
+[PASS] (c) Resort Hotel: 95% intervals equal value +/-1.96 x naive holdout RMSE (336.73)
+[PASS] (c) Resort Hotel: forecast total equals the sum of the months — total 25,315 room-nights
+[PASS] (d) spec A elasticity reproduces from the panel — recomputed 0.762 (95% CI 0.140 to 1.385) vs recorded 0.762
+[PASS] (d) spec B elasticity reproduces from the panel — recomputed 0.593 (95% CI 0.165 to 1.021) vs recorded 0.593
+[PASS] (e) ADR-band cancellation rates and revenues recompute — 0 mismatched bands
+[PASS] (e) total realized revenue matches — €25,996,260.41
+[PASS] (e) total revenue at risk from cancellations matches — €16,277,756.11
+[PASS] (f) every README number matches results.json — 98 numbers checked
+[PASS] (g) cancellation logit converges
+[PASS] (g) cancellation logit ADR odds ratio reproduces — recomputed OR 1.0283 (95% CI 1.0246 to 1.0320) vs recorded 1.0283
+[PASS] (g) cancellation logit Non Refund dummy odds ratio reproduces — recomputed Non Refund OR 420.2 (95% CI 341.9 to 516.4) vs recorded 420.2
+[PASS] (h) deposit-type rates and 60-90 Non Refund share recompute — No Deposit: 28.4% (n=104,641); Non Refund: 99.4% (n=14,587); Refundable: 22.2% (n=162); 60-90 Non Refund share 19.6%
+[PASS] (i) no retracted deposit claim in README or talking points — clean
+
+ALL CHECKS PASSED
