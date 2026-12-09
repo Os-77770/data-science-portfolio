@@ -23,6 +23,13 @@ Star-schema sales and commissions model in Power BI: DAX measures, Power Query, 
 → [Power BI project](powerbi-sales-commissions)
 
 
+### 🧾 Vendor Invoice & Payment Reconciliation Audit
+
+Reconciled 909 vendor invoices ($1,447,582) against 897 payments and a contract price list using SQL joins and window functions: 95.5% matched, with a 61-item issue log tying each discrepancy to its invoice and contract clause. Separated $7,545 recoverable from $13,979 owed, with the reconciliation balancing to the cent.
+
+→ [Reconciliation audit project](vendor-reconciliation-audit)
+
+
 ### 🧪 A/B Test Analysis
 
 Designed and analyzed an A/B test on 40,000 visitors: power analysis (6,693 per group), sample ratio mismatch and balance checks, two-proportion z-test and Welch's t-test. The redesigned page lifted conversion 9.94% to 11.65% (+1.70 pp, 95% CI 1.10–2.31, p < 0.001) and revenue per visitor $6.89 to $8.12.
