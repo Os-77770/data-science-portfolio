@@ -1,0 +1,7 @@
+status,invoice_count,total_invoiced,total_paid,net_difference
+matched,868,1371054.42,1371054.42,0.00
+overpaid,9,18027.25,19536.22,-1508.97
+underpaid,14,31160.50,28425.62,2734.88
+duplicate,9,16095.65,4315.75,11779.90
+unmatched,9,11244.10,0.00,11244.10
+TOTAL,909,1447581.92,1423933.96,23647.96

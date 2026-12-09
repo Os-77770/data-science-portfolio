@@ -1,0 +1,96 @@
+{
+  "company": "Cedar & Main Markets",
+  "period": "2025-01-01 to 2025-12-31",
+  "vendors": 10,
+  "total_invoices": 909,
+  "total_invoiced": 1447581.92,
+  "total_payments": 897,
+  "total_paid": 1423933.96,
+  "status": {
+    "matched": {
+      "count": 868,
+      "invoiced": 1371054.42,
+      "paid": 1371054.42
+    },
+    "overpaid": {
+      "count": 9,
+      "invoiced": 18027.25,
+      "paid": 19536.22,
+      "excess": 1508.97
+    },
+    "underpaid": {
+      "count": 14,
+      "invoiced": 31160.5,
+      "paid": 28425.62,
+      "shortfall": 2734.88
+    },
+    "duplicate": {
+      "count": 9,
+      "invoiced": 16095.65,
+      "paid_count": 4,
+      "paid_total": 4315.75,
+      "unpaid_count": 5,
+      "unpaid_total": 11779.9
+    },
+    "unmatched": {
+      "count": 9,
+      "invoiced": 11244.1
+    }
+  },
+  "pricing_above_contract": {
+    "lines_flagged": 18,
+    "invoices_affected": 18,
+    "overcharge_total": 1720.02
+  },
+  "orphan_payments": {
+    "count": 2,
+    "total": 601.95
+  },
+  "issue_log_rows": 61,
+  "vendors_with_issues": 10,
+  "buckets": {
+    "recover_from_vendors": 7544.74,
+    "owed_to_vendors": 13978.98,
+    "reject_not_paid": 11779.9,
+    "investigate": 601.95
+  },
+  "gross_flagged_value": 33905.57,
+  "reconciliation_identity": {
+    "invoiced_minus_paid": 23647.96,
+    "explained_by_discrepancies": 23647.96,
+    "difference": 0.0
+  },
+  "formatted": {
+    "total_invoices": "909",
+    "total_invoiced": "$1,447,581.92",
+    "total_paid": "$1,423,933.96",
+    "total_payments": "897",
+    "matched_count": "868",
+    "matched_share": "95.5%",
+    "overpaid_count": "9",
+    "overpaid_excess": "$1,508.97",
+    "underpaid_count": "14",
+    "underpaid_shortfall": "$2,734.88",
+    "duplicate_count": "9",
+    "duplicate_total": "$16,095.65",
+    "duplicate_paid_count": "4",
+    "duplicate_paid_total": "$4,315.75",
+    "duplicate_unpaid_count": "5",
+    "duplicate_unpaid_total": "$11,779.90",
+    "unmatched_count": "9",
+    "unmatched_total": "$11,244.10",
+    "pricing_lines": "18",
+    "pricing_invoices": "18",
+    "pricing_overcharge": "$1,720.02",
+    "orphan_count": "2",
+    "orphan_total": "$601.95",
+    "issue_log_rows": "61",
+    "vendors_with_issues": "10",
+    "bucket_recover": "$7,544.74",
+    "bucket_owed": "$13,978.98",
+    "bucket_reject": "$11,779.90",
+    "bucket_investigate": "$601.95",
+    "gross_flagged_value": "$33,905.57",
+    "invoiced_minus_paid": "$23,647.96"
+  }
+}

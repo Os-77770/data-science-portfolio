@@ -1,0 +1,62 @@
+issue_id,issue_type,invoice_id,invoice_number,vendor_name,invoice_date,amount,detail,contract_reference
+ISS-001,pricing_above_contract,CMM-INV-0016,GGB-5003,Golden Grain Bakery Supply,2025-10-14,23.16,All-Purpose Flour 50 lb invoiced at $26.53 vs contract $24.60 (x 12),"Price List 2025, §5.1"
+ISS-002,pricing_above_contract,CMM-INV-0082,LSS-5005,Lakeside Seafood,2025-06-09,101.75,Cod Fillet 5 lb invoiced at $34.35 vs contract $32.50 (x 55),"Price List 2025, §8.2"
+ISS-003,pricing_above_contract,CMM-INV-0092,CBD-5014,Cascade Beverage Distributors,2025-10-21,180.48,Cold Brew 12-pack invoiced at $35.51 vs contract $31.75 (x 48),"Price List 2025, §6.3"
+ISS-004,pricing_above_contract,CMM-INV-0105,BBD-5012,Bluebird Dairy,2025-10-18,14.98,Cheddar Cheese 5 lb invoiced at $22.47 vs contract $21.40 (x 14),"Price List 2025, §2.2"
+ISS-005,pricing_above_contract,CMM-INV-0130,HPP-5012,Harbor Paper & Packaging,2025-08-20,129.03,Toilet Paper 24-pack invoiced at $24.03 vs contract $21.50 (x 51),"Price List 2025, §4.2"
+ISS-006,pricing_above_contract,CMM-INV-0287,BBD-5029,Bluebird Dairy,2025-02-28,12.25,Butter 1 lb invoiced at $4.95 vs contract $4.60 (x 35),"Price List 2025, §2.3"
+ISS-007,pricing_above_contract,CMM-INV-0337,NGP-5027,Northgate Produce Co.,2025-12-18,99.33,Roma Tomatoes (case) invoiced at $20.81 vs contract $18.50 (x 43),"Price List 2025, §1.1"
+ISS-008,pricing_above_contract,CMM-INV-0386,NGP-5035,Northgate Produce Co.,2025-02-14,107.93,Russet Potatoes 50 lb invoiced at $22.31 vs contract $19.80 (x 43),"Price List 2025, §1.4"
+ISS-009,pricing_above_contract,CMM-INV-0443,BBD-5040,Bluebird Dairy,2025-02-18,15.98,Whole Milk (gallon) invoiced at $4.32 vs contract $3.85 (x 34),"Price List 2025, §2.1"
+ISS-010,pricing_above_contract,CMM-INV-0461,NGP-5040,Northgate Produce Co.,2025-09-22,23.92,Russet Potatoes 50 lb invoiced at $20.84 vs contract $19.80 (x 23),"Price List 2025, §1.4"
+ISS-011,pricing_above_contract,CMM-INV-0463,HPP-5046,Harbor Paper & Packaging,2025-10-01,93.84,Paper Towels 12-pack invoiced at $18.99 vs contract $16.95 (x 46),"Price List 2025, §4.1"
+ISS-012,pricing_above_contract,CMM-INV-0555,CBD-5066,Cascade Beverage Distributors,2025-12-26,170.28,Cold Brew 12-pack invoiced at $36.48 vs contract $31.75 (x 36),"Price List 2025, §6.3"
+ISS-013,pricing_above_contract,CMM-INV-0580,GGB-5067,Golden Grain Bakery Supply,2025-02-07,31.68,Granulated Sugar 25 lb invoiced at $20.79 vs contract $19.35 (x 22),"Price List 2025, §5.2"
+ISS-014,pricing_above_contract,CMM-INV-0594,HPP-5061,Harbor Paper & Packaging,2025-12-24,94.62,Toilet Paper 24-pack invoiced at $23.16 vs contract $21.50 (x 57),"Price List 2025, §4.2"
+ISS-015,pricing_above_contract,CMM-INV-0606,SCR-5059,Summit Coffee Roasters,2025-07-15,287.04,House Blend Beans 5 lb invoiced at $47.52 vs contract $42.00 (x 52),"Price List 2025, §3.1"
+ISS-016,pricing_above_contract,CMM-INV-0640,PMC-5058,Prairie Meat Company,2025-12-13,78.80,Pork Loin 10 lb invoiced at $31.87 vs contract $29.90 (x 40),"Price List 2025, §7.3"
+ISS-017,pricing_above_contract,CMM-INV-0775,LSS-5077,Lakeside Seafood,2025-11-05,181.56,Atlantic Salmon Fillet 5 lb invoiced at $51.34 vs contract $46.00 (x 34),"Price List 2025, §8.1"
+ISS-018,pricing_above_contract,CMM-INV-0783,NGP-5076,Northgate Produce Co.,2025-02-14,73.39,Iceberg Lettuce (case) invoiced at $16.04 vs contract $14.25 (x 41),"Price List 2025, §1.3"
+ISS-019,duplicate_payment,CMM-INV-0901,PMC-5007,Prairie Meat Company,2025-03-05,2360.50,"Invoice number PMC-5007 billed twice; original CMM-INV-0058 dated 2025-02-26 was already paid, and this duplicate was also paid in full — recover $2,360.50 from the vendor",Vendor Agreement §7.1 (duplicate billing)
+ISS-020,duplicate_payment,CMM-INV-0902,HPP-5006,Harbor Paper & Packaging,2025-08-02,1315.05,"Invoice number HPP-5006 billed twice; original CMM-INV-0079 dated 2025-07-26 was already paid, and this duplicate was also paid in full — recover $1,315.05 from the vendor",Vendor Agreement §7.1 (duplicate billing)
+ISS-021,duplicate_payment,CMM-INV-0903,HPP-5021,Harbor Paper & Packaging,2025-06-23,271.20,"Invoice number HPP-5021 billed twice; original CMM-INV-0205 dated 2025-06-16 was already paid, and this duplicate was also paid in full — recover $271.20 from the vendor",Vendor Agreement §7.1 (duplicate billing)
+ISS-022,duplicate_payment,CMM-INV-0904,GGB-5045,Golden Grain Bakery Supply,2025-01-24,369.00,"Invoice number GGB-5045 billed twice; original CMM-INV-0352 dated 2025-01-17 was already paid, and this duplicate was also paid in full — recover $369.00 from the vendor",Vendor Agreement §7.1 (duplicate billing)
+ISS-023,duplicate_invoice,CMM-INV-0905,CBD-5051,Cascade Beverage Distributors,2025-06-15,4098.85,"Invoice number CBD-5051 billed twice; original CMM-INV-0435 dated 2025-06-08 was already paid, and this duplicate was correctly not paid — reject it with the vendor so it is not paid later",Vendor Agreement §7.1 (duplicate billing)
+ISS-024,duplicate_invoice,CMM-INV-0906,SCR-5045,Summit Coffee Roasters,2025-12-25,3938.25,"Invoice number SCR-5045 billed twice; original CMM-INV-0503 dated 2025-12-18 was already paid, and this duplicate was correctly not paid — reject it with the vendor so it is not paid later",Vendor Agreement §7.1 (duplicate billing)
+ISS-025,duplicate_invoice,CMM-INV-0907,HPP-5058,Harbor Paper & Packaging,2025-04-09,118.65,"Invoice number HPP-5058 billed twice; original CMM-INV-0568 dated 2025-04-02 was already paid, and this duplicate was correctly not paid — reject it with the vendor so it is not paid later",Vendor Agreement §7.1 (duplicate billing)
+ISS-026,duplicate_invoice,CMM-INV-0908,CBD-5084,Cascade Beverage Distributors,2025-09-09,1814.40,"Invoice number CBD-5084 billed twice; original CMM-INV-0736 dated 2025-09-02 was already paid, and this duplicate was correctly not paid — reject it with the vendor so it is not paid later",Vendor Agreement §7.1 (duplicate billing)
+ISS-027,duplicate_invoice,CMM-INV-0909,CBD-5086,Cascade Beverage Distributors,2025-12-15,1809.75,"Invoice number CBD-5086 billed twice; original CMM-INV-0754 dated 2025-12-08 was already paid, and this duplicate was correctly not paid — reject it with the vendor so it is not paid later",Vendor Agreement §7.1 (duplicate billing)
+ISS-028,overpaid,CMM-INV-0050,SCR-5005,Summit Coffee Roasters,2025-10-12,156.57,"Paid $1,794.57 against invoiced $1,638.00",Payment Terms §4.3
+ISS-029,overpaid,CMM-INV-0057,GGB-5011,Golden Grain Bakery Supply,2025-07-19,293.74,"Paid $1,864.29 against invoiced $1,570.55",Payment Terms §4.3
+ISS-030,overpaid,CMM-INV-0071,SCR-5007,Summit Coffee Roasters,2025-10-18,200.73,"Paid $2,893.98 against invoiced $2,693.25",Payment Terms §4.3
+ISS-031,overpaid,CMM-INV-0224,SCR-5020,Summit Coffee Roasters,2025-03-15,231.62,"Paid $2,121.62 against invoiced $1,890.00",Payment Terms §4.3
+ISS-032,overpaid,CMM-INV-0263,ECS-5025,Evergreen Cleaning Supply,2025-04-20,99.63,"Paid $1,493.48 against invoiced $1,393.85",Payment Terms §4.3
+ISS-033,overpaid,CMM-INV-0728,CBD-5082,Cascade Beverage Distributors,2025-02-02,295.39,Paid $930.39 against invoiced $635.00,Payment Terms §4.3
+ISS-034,overpaid,CMM-INV-0756,SCR-5074,Summit Coffee Roasters,2025-06-09,117.86,"Paid $4,727.36 against invoiced $4,609.50",Payment Terms §4.3
+ISS-035,overpaid,CMM-INV-0812,GGB-5088,Golden Grain Bakery Supply,2025-11-17,69.05,"Paid $1,055.90 against invoiced $986.85",Payment Terms §4.3
+ISS-036,overpaid,CMM-INV-0814,LSS-5080,Lakeside Seafood,2025-04-14,44.38,"Paid $2,654.63 against invoiced $2,610.25",Payment Terms §4.3
+ISS-037,underpaid,CMM-INV-0090,LSS-5006,Lakeside Seafood,2025-10-31,126.63,"Paid $5,409.62 against invoiced $5,536.25",Payment Terms §4.3
+ISS-038,underpaid,CMM-INV-0199,NGP-5017,Northgate Produce Co.,2025-05-04,308.72,"Paid $1,634.08 against invoiced $1,942.80",Payment Terms §4.3
+ISS-039,underpaid,CMM-INV-0213,BBD-5023,Bluebird Dairy,2025-10-15,56.75,"Paid $1,805.45 against invoiced $1,862.20",Payment Terms §4.3
+ISS-040,underpaid,CMM-INV-0234,LSS-5023,Lakeside Seafood,2025-10-04,302.67,"Paid $3,355.08 against invoiced $3,657.75",Payment Terms §4.3
+ISS-041,underpaid,CMM-INV-0246,GGB-5033,Golden Grain Bakery Supply,2025-01-31,240.63,Paid $-106.38 against invoiced $134.25,Payment Terms §4.3
+ISS-042,underpaid,CMM-INV-0312,LSS-5031,Lakeside Seafood,2025-09-03,124.43,"Paid $3,015.57 against invoiced $3,140.00",Payment Terms §4.3
+ISS-043,underpaid,CMM-INV-0373,MFC-5042,Maplewood Floral Co.,2025-05-30,186.24,"Paid $1,067.76 against invoiced $1,254.00",Payment Terms §4.3
+ISS-044,underpaid,CMM-INV-0404,ECS-5038,Evergreen Cleaning Supply,2025-12-21,47.03,Paid $200.47 against invoiced $247.50,Payment Terms §4.3
+ISS-045,underpaid,CMM-INV-0436,MFC-5046,Maplewood Floral Co.,2025-02-15,124.22,"Paid $3,724.78 against invoiced $3,849.00",Payment Terms §4.3
+ISS-046,underpaid,CMM-INV-0513,SCR-5047,Summit Coffee Roasters,2025-11-03,264.25,"Paid $5,319.50 against invoiced $5,583.75",Payment Terms §4.3
+ISS-047,underpaid,CMM-INV-0583,SCR-5055,Summit Coffee Roasters,2025-02-08,229.66,"Paid $1,439.84 against invoiced $1,669.50",Payment Terms §4.3
+ISS-048,underpaid,CMM-INV-0670,MFC-5072,Maplewood Floral Co.,2025-02-18,330.59,Paid $132.91 against invoiced $463.50,Payment Terms §4.3
+ISS-049,underpaid,CMM-INV-0883,NGP-5085,Northgate Produce Co.,2025-06-13,229.55,"Paid $1,135.45 against invoiced $1,365.00",Payment Terms §4.3
+ISS-050,underpaid,CMM-INV-0885,LSS-5089,Lakeside Seafood,2025-10-24,163.51,Paid $291.49 against invoiced $455.00,Payment Terms §4.3
+ISS-051,unmatched_invoice,CMM-INV-0051,NGP-5004,Northgate Produce Co.,2025-10-05,826.65,No payment recorded for this invoice,Payment Terms §4.1
+ISS-052,unmatched_invoice,CMM-INV-0119,NGP-5007,Northgate Produce Co.,2025-03-31,629.00,No payment recorded for this invoice,Payment Terms §4.1
+ISS-053,unmatched_invoice,CMM-INV-0123,ECS-5008,Evergreen Cleaning Supply,2025-08-27,1402.00,No payment recorded for this invoice,Payment Terms §4.1
+ISS-054,unmatched_invoice,CMM-INV-0127,NGP-5011,Northgate Produce Co.,2025-01-29,1474.30,No payment recorded for this invoice,Payment Terms §4.1
+ISS-055,unmatched_invoice,CMM-INV-0325,GGB-5042,Golden Grain Bakery Supply,2025-12-22,80.55,No payment recorded for this invoice,Payment Terms §4.1
+ISS-056,unmatched_invoice,CMM-INV-0383,HPP-5038,Harbor Paper & Packaging,2025-12-12,1537.35,No payment recorded for this invoice,Payment Terms §4.1
+ISS-057,unmatched_invoice,CMM-INV-0475,ECS-5046,Evergreen Cleaning Supply,2025-08-20,1280.00,No payment recorded for this invoice,Payment Terms §4.1
+ISS-058,unmatched_invoice,CMM-INV-0548,MFC-5061,Maplewood Floral Co.,2025-08-04,3226.50,No payment recorded for this invoice,Payment Terms §4.1
+ISS-059,unmatched_invoice,CMM-INV-0668,PMC-5061,Prairie Meat Company,2025-11-11,787.75,No payment recorded for this invoice,Payment Terms §4.1
+ISS-060,orphan_payment,CMM-INV-10792,,,,412.75,Payment CMM-PAY-0892 of $412.75 on 2025-11-14 has no matching invoice,Payment Terms §4.3
+ISS-061,orphan_payment,CMM-INV-10793,,,,189.20,Payment CMM-PAY-0893 of $189.20 on 2025-11-14 has no matching invoice,Payment Terms §4.3

@@ -1,0 +1,9 @@
+PASS - regeneration byte-identical: all 4 CSVs byte-identical
+PASS - one status per invoice: 909 invoices in exactly one status ({'matched': 868, 'overpaid': 9, 'underpaid': 14, 'duplicate': 9, 'unmatched': 9})
+PASS - line totals match invoices: all 909 invoice totals match their lines exactly, to the cent
+PASS - reconciliation identity holds: invoiced - paid 23647.96 = explained 23647.96, difference 0.0 (recomputed 23647.96)
+PASS - issue log count matches flagged: 61 issue-log rows = 18 pricing + 9 duplicates + 9 overpaid + 14 underpaid + 9 unmatched + 2 orphans
+PASS - README numbers match outputs: all 31 formatted numbers appear in README.md
+PASS - buckets sum to gross flagged value: buckets sum to $33,905.57 = gross flagged value $33,905.57 (recover $7,544.74 + owed $13,978.98 + reject $11,779.90 + investigate $601.95)
+
+All checks PASS
